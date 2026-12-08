@@ -1,0 +1,7 @@
+!*_test.asm
+
+output_*/
+!output_program/
+
+*.pyc
+*.circ
